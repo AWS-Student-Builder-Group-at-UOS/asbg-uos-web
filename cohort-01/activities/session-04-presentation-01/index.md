@@ -5,8 +5,10 @@ presentation: 1
 date: 2026-11-24
 title:
   ko: "ASBG EC2 Night: 세 캠퍼스의 SBG 리더에게 들은 클라우드 커리어"
+  en: "ASBG EC2 Night: Cloud Career Talks from SBG Leaders at Three Campuses"
 description:
   ko: "세션 04는 조금 특별하게, 다른 캠퍼스의 SBG 리더 세 분을 모시고 ASBG EC2 Night를 열었습니다. 클라우드 분야를 어떻게 준비하면 좋을지부터 현업에서 장애 원인을 찾는 과정, 서비스를 직접 만들고 운영해 온 3년의 경험까지 들었습니다. 왜 이런 자리를 만들었고 어떤 시간이었는지 남겨 둡니다."
+  en: "Session 04 was a little special: we invited three SBG leaders from other campuses and held ASBG EC2 Night. We heard about how to prepare for a career in cloud, how engineers track down the cause of an outage on the job, and three years of building and running services firsthand. Here's why we set it up and how the evening went."
 keywords: [EC2 Night, Campus Connect, Cloud Career]
 speakers: [son-subin]
 thumbnail: img/thumbnail.svg
