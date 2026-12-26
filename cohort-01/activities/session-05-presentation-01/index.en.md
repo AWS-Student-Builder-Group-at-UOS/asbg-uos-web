@@ -1,34 +1,32 @@
-> The day all 19 members of our first cohort wrapped up the semester together
+> The day we wrapped up a semester of learning together with a smile
 
-On December 22, we held the last session of ASBG UOS's first cohort. Instead of building one more new service, we reviewed what we had learned over the semester and celebrated completing it together. We started with a talk on certification, looked back on the cohort, solved AWS problems in teams, and finished with a closing ceremony.
+It feels like our September kickoff was just the other day, and somehow it was already December. Saying goodbye and leaving it at that would have been a shame, so we prepared a certification talk to help with whatever everyone studies next, and a team showdown where they could put everything they'd learned to use.
 
 ## 01. Conquering CLF-C02!
 
-First up was a talk on AWS Certified Cloud Practitioner (CLF-C02). It's an entry-level certification that many people new to AWS go for, and it covers four areas: cloud concepts, security, technology, and billing.
+First up was a talk on CLF-C02 (AWS Certified Cloud Practitioner), the entry-level AWS certification. The exam covers a lot of ground, from cloud concepts to security, technology, and billing, but the talk picked out just the essentials and summed them up in 20 keywords.
 
-The talk introduced a way to approach the questions: read the question, find the keywords, then pick the service that fits. For example, if you see "doesn't want to manage servers" or "runs code only when a request comes in," you think of AWS Lambda. We went through Regions and Availability Zones, the shared responsibility model, and services that are easy to mix up because their names are so similar, then summed it all up in 20 keywords. We also set aside time to work through 20 official practice questions so everyone could put it to use right away.
+The trick is to find the keyword in a question and connect it to a service. If you see "doesn't want to manage servers," think of AWS Lambda; if you see "fast for users around the world," think of CloudFront. After the talk, there were 20 official practice questions so everyone could check their skills right away.
 
-## 02. Looking back on our first cohort
+## 02. What's changing in Cohort 2
 
-We then looked back on the path our first cohort took from the kickoff to the closing ceremony. In Session 02 we drew our first architecture with EC2 and VPC, and in Session 03 we built a serverless service with Lambda. At EC2 Night in Session 04, we met SBG leaders from other campuses.
+We also gave a sneak peek at what we want to try in the second cohort. Members will form study groups that fit their goals, such as cloud engineering, development, or certification, and then present what they studied at our sessions. We want to be a club where nobody just listens, and everyone gets a turn as the speaker.
 
-We also shared what will change in the second cohort. Members will form study groups around the careers they're interested in, then present what they learn there at our sessions. If the first cohort learned together by listening to talks, everyone in the second cohort will get a turn to give one.
+## 03. Asseun's Plan: bet on what you know
 
-## 03. Solving AWS troubleshooting problems as teams
+The highlight of the day was "Asseun's Plan," a face-off between four teams. The setup: something has gone wrong with the ASBG website, and each team puts their heads together to pick the best fix. Teams could bet as many chips as they felt confident about, so everyone took every single question seriously. Here's what came up, so try solving them yourself.
 
-Next, we split into four teams for a round of AWS problems we called "Asseun's Plan." Each problem imagined that something had gone wrong with the ASBG website, and teams talked it over to choose the best fix. Teams could bet chips depending on how confident they were in their answer, so everyone gave it serious thought.
+- **What if images load far too slowly overseas?** CloudFront delivers them from a location close to each user.
+- **What if traffic suddenly grows tenfold?** EC2 Auto Scaling adjusts the number of servers to match.
+- **What if you run more Lambda functions and get more errors?** The database connections are maxed out, so RDS Proxy pools and reuses them.
+- **What if you delete data by mistake?** It disappears from the replicas too, so point-in-time recovery (PITR) brings back the data from just before the deletion.
 
-- **What if images load slowly overseas?** Connect CloudFront and serve the images from edge locations close to users.
-- **What if traffic suddenly grows tenfold?** Use EC2 Auto Scaling to adjust the number of servers to match the traffic.
-- **What if you raise Lambda's concurrency limit and get even more errors?** The database is running out of connections, so use RDS Proxy to pool and reuse them.
-- **What if you delete data by mistake?** The deletion carries over to the replicas too, so use point-in-time recovery (PITR) to restore the data from just before the deletion to a new database.
+Back in September, even the names of these services were unfamiliar. Solving problems like these with them made us realize how much we had learned over the semester.
 
-All four problems grew out of the web servers, serverless, and databases we covered this semester. After each one, we also went over why that solution was the right fit.
+## 04. Congratulations, everyone!
 
-## 04. The closing ceremony
-
-Finally, we handed out certificates and took a group photo. In all, 19 members completed the first cohort.
+To finish, we handed out certificates and took a group photo together. A huge well done to all 19 of you who stayed with us to the end, even in the middle of a busy semester.
 
 ![Group photo at the first cohort's closing ceremony](img/photo-group.webp)
 
-This was our very first cohort and not everything was perfect, but we made it through the semester thanks to everyone who stayed with us to the end. Great work, everyone in Cohort 1. See you again in Cohort 2!
+Thanks to you, ASBG UOS's very first cohort ended on a happy note. See you again in Cohort 2!
