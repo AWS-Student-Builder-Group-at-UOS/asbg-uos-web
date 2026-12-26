@@ -10,7 +10,7 @@ description:
   ko: "1기의 마지막 세션이었습니다. AWS 입문 자격증인 CLF-C02의 핵심 개념을 정리하고, 팀을 나눠 AWS 장애 대응 문제를 풀었습니다. 한 학기를 돌아보며 19명이 함께 수료한 날을 남겨 둡니다."
   en: "This was the last session of our first cohort. We went over the key concepts of CLF-C02, the entry-level AWS certification, and split into teams to solve AWS troubleshooting problems. Here's a look back at the semester and the day 19 of us completed it together."
 keywords: [CLF-C02, Troubleshooting, Graduation]
-speakers: [lee-yena, son-subin]
+speakers: [hwang-sujin, son-subin]
 thumbnail: img/thumbnail.svg
 ---
 
